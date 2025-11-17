@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYC Thrift Map</title>
+    <link rel="stylesheet" href="https://api.tiles.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="landing-page" class="landing-page">
+        <div class="landing-content">
+            <h1 class="landing-title">NYC Thrift Map</h1>
+            <p class="landing-description">
+                Discover the best thrift and vintage stores across New York City. Navigate the subway map to find curated secondhand shops, each marked with their location and the nearest subway station. Plan your thrifting journey through Manhattan, Brooklyn, and the Bronx.
+            </p>
+            <button id="enter-button" class="enter-button">Enter the Map</button>
+        </div>
+    </div>
+    <div id="map" class="map-hidden"></div>
+    
+    <div class="header-wrap">
+        <header>
+            <h1>NYC Thrift Map</h1>
+            <p class="subtitle">Find the best thrift and vintage stores in NYC. 🛍️ Click on the emoji markers to see store details and the nearest subway station.</p>
+            <div class="legend" id="legend">
+                <!-- Legend items will be dynamically generated -->
+            </div>
+        </header>
+    </div>
+
+    <div id="story-panel" class="story-panel hidden">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <div class="story-content">
+            <div class="story-header">
+                <span class="story-line-badge" id="story-line-badge"></span>
+                <h2 id="story-title"></h2>
+            </div>
+            <div class="story-body">
+                <div class="story-illustration" id="story-illustration"></div>
+                <div class="story-location" id="story-location"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/18639/lines.js"></script>
+    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/18639/stops.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
